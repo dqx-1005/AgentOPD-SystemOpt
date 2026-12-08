@@ -1,0 +1,21 @@
+{
+  "input": "/path/to/AgentOPD-SystemOpt/data/alfworld_expert_rollouts.jsonl",
+  "input_sha256": "f4222d0d7c036a8e9d36df799c32a07cd3fa1edc3b062c9af6a680252aad0b07",
+  "output_sha256": "92adbd70f76fd86acbf8f368915124eb9e9694fe89691cdbe58069863099a1d0",
+  "tokenizer": "/path/to/AgentOPD-SystemOpt/model/Qwen3-0.6B",
+  "tokenizer_revision": null,
+  "seed": 42,
+  "max_prompt_tokens": 1024,
+  "counts": {
+    "train": 661,
+    "heldout": 55
+  },
+  "episodes": 36,
+  "prompt_tokens": {
+    "min": 101,
+    "max": 1023,
+    "mean": 535.6201117318436
+  },
+  "history_trimmed": 129,
+  "schema": "episode_id,turn_id,instruction,observation,history"
+}

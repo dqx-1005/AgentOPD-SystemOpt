@@ -1,0 +1,17 @@
+V0 phase timing on ALFWorld decision contexts
+3 warmup steps and 20 measured steps. Mean profiled step: 1036.9 ms.
+
+Phase                                      Mean ms    Share
+Student generation                           517.7    49.9%
+Backward and checkpoint recomputation        254.7    24.6%
+Student backbone forward                     113.7    11.0%
+Teacher backbone forward                      90.2     8.7%
+Other step work                               49.2     4.7%
+AdamW optimizer step                           7.1     0.7%
+Logit projection and distillation loss         4.2     0.4%
+
+Phase timings use synchronized host wall time. The GPU synchronization can
+change overlap and add overhead. Use the separate formal runs for speedups.
+The forward rows time the backbones. Both output heads are counted with
+distillation loss. Backward includes activation checkpoint recomputation.
+Other work includes untimed data preparation, gradient clipping and callbacks.

@@ -1,0 +1,4 @@
+trl:
+  use_vllm: true
+  model_init_kwargs: {dtype: bfloat16, attn_implementation: sdpa}
+  teacher_model_init_kwargs: {dtype: bfloat16, attn_implementation: sdpa}

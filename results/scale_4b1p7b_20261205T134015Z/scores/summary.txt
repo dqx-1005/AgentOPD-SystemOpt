@@ -1,0 +1,10 @@
+ALFWorld heldout next-action evaluation
+55 contexts from 4 episodes, greedy BF16 SDPA decoding.
+Maximum generated tokens: 32. Student adapters were evaluated on the same base model.
+Actions are compared after whitespace and case normalization.
+Admissibility is checked against the replayed state's available commands, including the verified expert action.
+Each context uses a fixed expert prefix. The metrics describe one-step prediction.
+
+student_base: expert match 7/55 (12.73%), admissible action 14/55 (25.45%).
+teacher: expert match 8/55 (14.55%), admissible action 21/55 (38.18%).
+student_v3: expert match 7/55 (12.73%), admissible action 16/55 (29.09%).

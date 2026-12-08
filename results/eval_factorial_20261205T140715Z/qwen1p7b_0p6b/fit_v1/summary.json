@@ -1,0 +1,12 @@
+{
+  "variant": "v1",
+  "steps": 53,
+  "warmup": 3,
+  "train_wall_s": 36.15468023531139,
+  "train_loss": 2.489602746266239,
+  "trainable_parameters": 2293760,
+  "adapter_changed": true,
+  "last_vllm_synced_step": 52,
+  "teacher_loaded_in_4bit": false,
+  "adapter": "/path/to/AgentOPD-SystemOpt/results/eval_factorial_20261205T140715Z/qwen1p7b_0p6b/fit_v1/adapter"
+}

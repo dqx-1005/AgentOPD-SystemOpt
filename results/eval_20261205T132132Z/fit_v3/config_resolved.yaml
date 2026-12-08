@@ -1,0 +1,52 @@
+model:
+  student: /path/to/AgentOPD-SystemOpt/model/Qwen3-0.6B
+  teacher: /path/to/AgentOPD-SystemOpt/model/Qwen3-1.7B
+  student_revision: master
+  teacher_revision: master
+data:
+  path: results/formal_20261205T123755Z/input/turns.jsonl
+  max_prompt_tokens: 1024
+  split: train
+  sha256: null
+peft:
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.0
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+trl:
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 1
+  max_completion_length: 32
+  learning_rate: 1.0e-05
+  max_steps: 53
+  warmup_steps: 0
+  logging_steps: 1
+  save_strategy: 'no'
+  eval_strategy: 'no'
+  report_to: none
+  bf16: true
+  gradient_checkpointing: true
+  optim: adamw_torch
+  seed: 42
+  beta: 1.0
+  temperature: 1.0
+  top_p: 1.0
+  top_k: 0
+  chat_template_kwargs:
+    enable_thinking: false
+  use_vllm: true
+  vllm_mode: colocate
+  vllm_gpu_memory_utilization: 0.25
+  vllm_max_model_length: 1152
+  vllm_tensor_parallel_size: 1
+  vllm_enable_sleep_mode: false
+  model_init_kwargs:
+    dtype: bfloat16
+    attn_implementation: sdpa
+  teacher_model_init_kwargs:
+    dtype: bfloat16
+    attn_implementation: sdpa

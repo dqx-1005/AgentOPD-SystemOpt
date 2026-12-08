@@ -1,0 +1,14 @@
+OPD ALFWorld formal benchmark
+4 variants, 3 independent processes per variant, 3 warmup and 50 measured steps per run.
+The same prepared ALFWorld dataset and configured seed (42) were used for all runs.
+Prepared dataset SHA-256: 92adbd70f76fd86acbf8f368915124eb9e9694fe89691cdbe58069863099a1d0
+
+Variant  Median step (s)  Run-median range (s)  Speedup vs V0  Peak sampled GPU (GiB)
+V0                 1.032     1.014–1.034              1.00x                   5.65
+V1                 0.686     0.686–0.692              1.50x                  14.29
+V2                 0.916     0.915–0.953              1.13x                   5.31
+V3                 0.649     0.640–0.659              1.59x                  12.95
+
+Median step time is the median of the three run medians. GPU memory is the
+highest recorded one-second sample across the three runs.
+These runs measure distillation on fixed decision contexts.

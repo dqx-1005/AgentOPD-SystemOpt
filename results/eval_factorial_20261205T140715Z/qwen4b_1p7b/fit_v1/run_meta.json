@@ -1,0 +1,10 @@
+{
+  "variant": "v1",
+  "data_sha256": "92adbd70f76fd86acbf8f368915124eb9e9694fe89691cdbe58069863099a1d0",
+  "student": "/path/to/AgentOPD-SystemOpt/model/Qwen3-1.7B",
+  "teacher": "/path/to/AgentOPD-SystemOpt/model/Qwen3-4B",
+  "student_revision": "master",
+  "teacher_revision": "master",
+  "seed": 42,
+  "warmup": 3
+}

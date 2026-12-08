@@ -1,0 +1,17 @@
+episode_id,model,contexts,expert_matches,expert_match_pct,admissible_actions,admissible_action_pct
+train/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150403_049073,student_base,13,0,0.0,5,38.46153846153846
+train/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110224_056978,student_base,6,0,0.0,0,0.0
+train/pick_clean_then_place_in_recep-Cloth-None-CounterTop-408/trial_T20190908_103252_065529,student_base,14,0,0.0,2,14.285714285714286
+train/pick_heat_then_place_in_recep-Plate-None-CounterTop-5/trial_T20190908_202657_722894,student_base,22,1,4.545454545454546,5,22.727272727272727
+train/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150403_049073,teacher,13,3,23.076923076923077,7,53.84615384615385
+train/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110224_056978,teacher,6,1,16.666666666666668,1,16.666666666666668
+train/pick_clean_then_place_in_recep-Cloth-None-CounterTop-408/trial_T20190908_103252_065529,teacher,14,1,7.142857142857143,1,7.142857142857143
+train/pick_heat_then_place_in_recep-Plate-None-CounterTop-5/trial_T20190908_202657_722894,teacher,22,2,9.090909090909092,5,22.727272727272727
+train/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150403_049073,student_v0,13,0,0.0,5,38.46153846153846
+train/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110224_056978,student_v0,6,0,0.0,0,0.0
+train/pick_clean_then_place_in_recep-Cloth-None-CounterTop-408/trial_T20190908_103252_065529,student_v0,14,0,0.0,2,14.285714285714286
+train/pick_heat_then_place_in_recep-Plate-None-CounterTop-5/trial_T20190908_202657_722894,student_v0,22,1,4.545454545454546,5,22.727272727272727
+train/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150403_049073,student_v3,13,0,0.0,5,38.46153846153846
+train/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110224_056978,student_v3,6,0,0.0,0,0.0
+train/pick_clean_then_place_in_recep-Cloth-None-CounterTop-408/trial_T20190908_103252_065529,student_v3,14,0,0.0,2,14.285714285714286
+train/pick_heat_then_place_in_recep-Plate-None-CounterTop-5/trial_T20190908_202657_722894,student_v3,22,1,4.545454545454546,5,22.727272727272727

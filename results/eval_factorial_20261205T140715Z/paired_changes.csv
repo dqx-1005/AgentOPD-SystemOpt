@@ -1,0 +1,17 @@
+pair,change,before,after,metric,gained,lost,net
+qwen4b_1p7b,vLLM with eager,v0,v1,expert_match,0,0,0
+qwen4b_1p7b,vLLM with eager,v0,v1,admissible_action,0,1,-1
+qwen4b_1p7b,vLLM with SDPA,v2,v3,expert_match,0,0,0
+qwen4b_1p7b,vLLM with SDPA,v2,v3,admissible_action,1,0,1
+qwen4b_1p7b,SDPA with native generation,v0,v2,expert_match,0,0,0
+qwen4b_1p7b,SDPA with native generation,v0,v2,admissible_action,0,0,0
+qwen4b_1p7b,SDPA with vLLM,v1,v3,expert_match,0,0,0
+qwen4b_1p7b,SDPA with vLLM,v1,v3,admissible_action,2,0,2
+qwen1p7b_0p6b,vLLM with eager,v0,v1,expert_match,0,0,0
+qwen1p7b_0p6b,vLLM with eager,v0,v1,admissible_action,0,0,0
+qwen1p7b_0p6b,vLLM with SDPA,v2,v3,expert_match,0,0,0
+qwen1p7b_0p6b,vLLM with SDPA,v2,v3,admissible_action,0,0,0
+qwen1p7b_0p6b,SDPA with native generation,v0,v2,expert_match,0,0,0
+qwen1p7b_0p6b,SDPA with native generation,v0,v2,admissible_action,0,0,0
+qwen1p7b_0p6b,SDPA with vLLM,v1,v3,expert_match,0,0,0
+qwen1p7b_0p6b,SDPA with vLLM,v1,v3,admissible_action,0,0,0

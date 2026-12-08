@@ -1,0 +1,10 @@
+{
+  "variant": "v3",
+  "steps": 53,
+  "warmup": 3,
+  "train_wall_s": 34.52425053156912,
+  "train_loss": 2.4470728995665065,
+  "trainable_parameters": 2293760,
+  "adapter_changed": true,
+  "last_vllm_synced_step": 52
+}

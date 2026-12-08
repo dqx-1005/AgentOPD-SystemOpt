@@ -1,0 +1,27 @@
+Qwen3-4B → Qwen3-1.7B, V0 versus V3 accuracy comparison
+Matched BF16 LoRA training, same seed and data, one run per variant with 53 updates.
+
+ALFWorld heldout next-action evaluation
+55 contexts from 4 episodes, greedy BF16 SDPA decoding.
+Maximum generated tokens: 32. Student adapters were evaluated on the same base model.
+Actions are compared after whitespace and case normalization.
+Admissibility is checked against the replayed state's available commands, including the verified expert action.
+Each context uses a fixed expert prefix. The metrics describe one-step prediction.
+
+student_base: expert match 7/55 (12.73%), admissible action 14/55 (25.45%).
+teacher: expert match 8/55 (14.55%), admissible action 21/55 (38.18%).
+student_v0: expert match 7/55 (12.73%), admissible action 15/55 (27.27%).
+student_v3: expert match 7/55 (12.73%), admissible action 16/55 (29.09%).
+
+Paired V3 vs V0 differences on the same 55 decisions:
+expert_match: 0 gained, 0 lost (net +0)
+admissible_action: 1 gained, 0 lost (net +1)
+Normalized predictions changed on 3/55 contexts.
+
+Per-episode V0 → V3 counts:
+train/look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150403_049073: 13 decisions, expert matches 3 → 3, admissible actions 8 → 8.
+train/pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110224_056978: 6 decisions, expert matches 1 → 1, admissible actions 1 → 1.
+train/pick_clean_then_place_in_recep-Cloth-None-CounterTop-408/trial_T20190908_103252_065529: 14 decisions, expert matches 1 → 1, admissible actions 1 → 1.
+train/pick_heat_then_place_in_recep-Plate-None-CounterTop-5/trial_T20190908_202657_722894: 22 decisions, expert matches 2 → 2, admissible actions 5 → 6.
+
+These four episodes and one seed support a descriptive comparison.
